@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.3](https://github.com/PhyberApex/nvml-exporter/compare/v1.0.2...v1.0.3) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency nvidia-ml-py to v13.620.70 ([#16](https://github.com/PhyberApex/nvml-exporter/issues/16)) ([d421619](https://github.com/PhyberApex/nvml-exporter/commit/d42161933deaf15f224b9cbadfcb5b5ba8c0e076))
+* **deps:** update python:3.15-slim docker digest to 41ffdbb ([#14](https://github.com/PhyberApex/nvml-exporter/issues/14)) ([3975a6a](https://github.com/PhyberApex/nvml-exporter/commit/3975a6ad6eae34d2e6607a8674abd41f6b6761ae))
+* **deps:** update python:3.15-slim docker digest to b70a7fb ([#17](https://github.com/PhyberApex/nvml-exporter/issues/17)) ([04284e3](https://github.com/PhyberApex/nvml-exporter/commit/04284e30763074d533477c7df828c0e497ad038d))
+
 ## [1.0.2](https://github.com/PhyberApex/nvml-exporter/compare/v1.0.1...v1.0.2) (2026-11-28)
 
 
