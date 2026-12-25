@@ -191,6 +191,10 @@ python -m unittest discover -p 'test_*.py' -v
 The tests stub `pynvml` in-process, so they run anywhere, with no GPU and no driver. CI runs
 them on every pull request and builds the image.
 
+## Author
+
+Made by [Janis Walliser (PhyberApex)](https://phyberapex.de).
+
 ## License
 
 [MIT](LICENSE)
