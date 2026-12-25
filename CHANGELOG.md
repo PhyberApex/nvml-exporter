@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.4](https://github.com/PhyberApex/nvml-exporter/compare/v1.0.3...v1.0.4) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update python:3.15-slim docker digest to 0f67aa5 ([#20](https://github.com/PhyberApex/nvml-exporter/issues/20)) ([a5e4057](https://github.com/PhyberApex/nvml-exporter/commit/a5e405704fabd9600bd107301435675e8a9a04f8))
+* **deps:** update python:3.15-slim docker digest to 614f360 ([#18](https://github.com/PhyberApex/nvml-exporter/issues/18)) ([e99b9ad](https://github.com/PhyberApex/nvml-exporter/commit/e99b9adf69c83643a1e5423c7e6ffed17552b2a7))
+
 ## [1.0.3](https://github.com/PhyberApex/nvml-exporter/compare/v1.0.2...v1.0.3) (2026-12-12)
 
 
